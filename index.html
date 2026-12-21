@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="wanderland-build" content="flower-station-pavilion-steady-lemi-title-20261221-avatar-scale-656">
+<meta name="wanderland-build" content="wanderland-fast-v1-clean-shot-clear-sky-20261221-avatar-scale-656">
 <title>畅游小世界</title>
 <style>
  html{background:#eef1e7;color:#264037;font:16px system-ui,sans-serif}
@@ -21,11 +21,11 @@
 <script>
 (async () => {
   // Release manifest. Update with .devcontainer/refresh-preview-manifest.py.
-  const files=/* CHUNKS START */[["island.html.gz.part-00",12294253,"a1afe69bd7d890fc4412733bbb807b54f112b801d01ededf16b9046993760ab1"],["island.html.gz.part-01",9078963,"1c534b0e6e2a5a36443132ad9956f93e4f4d6a1a0740e397c3fba8700ae16c90"],["island.html.gz.part-02",6811849,"740a7c613f77c0af6781d7a658991e6a9ae611fec01f35580a722e95f0964c4b"],["island.html.gz.part-03",5791032,"8199fd30db664099304b8788d6e53579bfaf6168db610fdc29ca7a96f15dc4f4"]]/* CHUNKS END */;
+  const files=/* CHUNKS START */[["island-fast-v1-boot-clean-shot.pack",8952423,"6d47a51209c282088e004832bee73e8493a261de25d56dd21919d4903f38d9aa"],["island-fast-v1-town-stage.pack",646586,"90dcc1b98b208168f1ebd039aec9f086bd10038f6143db7d078bd9f33883d48e"],["island-fast-v1-town-shops.pack",1457970,"98b8700cedbd0c2517a3ad0efd44e8cab25c7b0ab553d47af8f8638894e98ec9"],["island-fast-v1-grass.pack",2723840,"0d10f9ee3435f49e93dbfd4b1a5124cd7c0eda24b54976a859cfd1de5e0b4330"],["island-fast-v1-sign.pack",1339847,"d552001d465bd237e27943801000627df74812f1a7dd4f9106366a2b630d8eeb"],["island-fast-v1-records.pack",818638,"52c9b0593697fdbcbd418b7eca0e16dcca0e0ec6ebaa04e1f13ea4d965095d3f"],["island-fast-v1-gates.pack",3180822,"d525336ce7a30a3a659315151e53865232056c7460e4e4a2ed9e4d91cc1881a2"],["island-fast-v1-wayfinding.pack",890868,"60ca4f62905964af12142a7550506f8a0686c1f927cadde2156a2517560146dd"],["island-fast-v1-spring-extra.pack",2277960,"9602aa930ede605747496ccd5308a17041f5a1cf981496896ba1709367ef9971"],["island-fast-v1-cinema.pack",292468,"7598011497b773a55892f243caf3de8e45b28aa23c6d67d00f22f18326bc026a"],["island-fast-v1-autumn-extra.pack",169150,"852b2d43accdf284627c2095c52aad2a1876b446d65dfd38ffc7ab14bc3d20fb"],["island-fast-v1-fountain-garden.pack",333062,"6822e47327b86f6552ab263daae5a497870cc8cced9bbde6b0a6266b60bcfac9"],["island-fast-v1-honesty.pack",925914,"47f3629ade499c50149d5908d475f434b6b259fae29a7408968a4025767859e9"],["island-fast-v1-hot.pack",394391,"c921385403f2a1132da076e9bfc2425f4e662735b26ef6b80517d9da1750fc8f"],["island-fast-v1-keep-house.pack",327158,"9ece98c3996d7e6be35ae56b5d2095bc5bbddbc3e45f1841d17e6a5bacc6f8db"],["island-fast-v1-letter.pack",1294672,"b6b643ed6140adc1ca13296c985f928cdc18fa154dae81231b96837aa700d582"],["island-fast-v1-midnight.pack",763217,"78b3071f6f1319087498d175fe5e4de2328d2c93d37a4ba7e9ef2bea8612706b"],["island-fast-v1-salt.pack",1190243,"35fb9ed9d4d013dd775606ef22bbf4eed61b319820372b2755dacd3e1ca5c21a"],["island-fast-v1-toast.pack",1759546,"49476143de386ca26c01ff46e58c5dc5399436555db34f9d83bfb400295db7f8"],["island-fast-v1-tu.pack",97756,"32623491396363182e7a3fb9010d5b4a5a3949426b47fc5bac6dec4b585d6f71"],["island-fast-v1-unhappy.pack",797239,"8607b13d678a69b272a00a79f7ba394ff8ed2696fe052c06e5b9592f1bfde3cc"],["island-fast-v1-plaza.pack",1347310,"7dcde083954c161b34a9a6dc30a95605cea7d1841aa3e380e909aac10e03f602"],["island-fast-v1-cat.pack",1794724,"7197715f59e2784de9e3a71edc78a40bc16240bec161288db564d99a998b6da1"]]/* CHUNKS END */;
   const status=document.getElementById('status'),bar=document.getElementById('progress'),note=document.getElementById('note'),retry=document.getElementById('retry');
   const total=files[0][1],loaded=files.map(()=>0);
-  const placement={"coverArchive":1,"meadowRoots":1,"musicLane-lantern":1,"musicLane-shell":1,"musicLane-skate":1,"musicLane-toy":1,"musicLane-alpine":1,"musicLane-post":1,"musicLane-boho":1,"musicLane-balloon-tree":1,"musicLane-stars":1,"musicLane-flowers":1,"musicLane-topiary":1,"musicLane-curve-border":1,"musicLane-balloon-seat":1,"soundMeadowOriginalGLB":1,"six-model-letter":1,"six-model-unhappy":1,"cinematicArchive":2,"musicLane-spring":2,"musicLane-summer":2,"musicLane-autumn":2,"musicLane-winter":2,"musicLane-guide-meadow-entry":2,"musicLane-guide-east-meadow":2,"musicLane-guide-spring-fountain":2,"musicLane-guide-flower-station":2,"musicLane-guide-fair-path":2,"musicLane-guide-lotus-turn":2,"musicLane-guide-red-hill-turn":2,"musicLane-guide-snowtown-fork":2,"musicLane-guide-cloud-climb":2,"musicLane-guide-carousel-climb":2,"silver-bloom-glb":2,"stars-lookout-glb":2,"spring-sakura-original":2,"six-model-salt":3,"six-model-honesty":3,"six-model-toast":3,"six-model-fountain-garden":3,"six-model-tu":3,"six-model-hot":3,"six-model-midnight":3,"six-model-keep-house":3};
-  const storeName='wanderland-payload-v1';
+  const placement={"musicLane-boho":1,"musicLane-balloon-seat":1,"musicLane-balloon-tree":1,"musicLane-lantern":2,"musicLane-shell":2,"musicLane-skate":2,"musicLane-toy":2,"musicLane-alpine":2,"musicLane-post":2,"musicLane-stars":2,"musicLane-flowers":2,"musicLane-topiary":2,"musicLane-curve-border":2,"meadowRoots":3,"soundMeadowOriginalGLB":4,"coverArchive":5,"musicLane-spring":6,"musicLane-summer":6,"musicLane-autumn":6,"musicLane-winter":6,"musicLane-guide-carousel-climb":7,"musicLane-guide-cloud-climb":7,"musicLane-guide-east-meadow":7,"musicLane-guide-fair-path":7,"musicLane-guide-flower-station":7,"musicLane-guide-lotus-turn":7,"musicLane-guide-meadow-entry":7,"musicLane-guide-red-hill-turn":7,"musicLane-guide-snowtown-fork":7,"musicLane-guide-spring-fountain":7,"spring-sakura-original":8,"silver-bloom-glb":8,"cinematicArchive":9,"stars-lookout-glb":10,"six-model-fountain-garden":11,"six-model-honesty":12,"six-model-hot":13,"six-model-keep-house":14,"six-model-letter":15,"six-model-midnight":16,"six-model-salt":17,"six-model-toast":18,"six-model-tu":19,"six-model-unhappy":20,"audienceArchive":21,"plazaArchive":21,"catSkinArchive":22};
+  const storeName='wanderland-payload-v2-fast';
   const base=new URL('.',location.href),controller=new AbortController(),signal=controller.signal;
   const keyFor=([name,size,hex])=>new URL(name+'?content='+hex,base).href;
   const keys=new Set(files.map(keyFor));
@@ -63,7 +63,7 @@
     };
     try{
       renewed();
-      const res=await fetch(key,{cache:'no-store',credentials:'same-origin',redirect:'error',signal});
+      const res=await fetch(key,{priority:i<=1?'high':i<=2?'auto':'low',cache:'no-store',credentials:'same-origin',redirect:'error',signal});
       if(!res.ok)throw new Error('HTTP '+res.status);
       const dst=new Uint8Array(n);
       if(res.body){
@@ -85,8 +85,7 @@
       }
       clearTimeout(timer);
       if(!await correct(dst.buffer,n,digest))throw new Error('version');
-      if(store)try{await store.put(key,new Response(dst,{headers:{'Content-Type':'application/octet-stream'}}));}
-      catch(e){console.warn('Preview cache write failed',e);}
+      if(store)store.put(key,new Response(dst,{headers:{'Content-Type':'application/octet-stream'}})).catch(e=>console.warn('Preview cache write failed',e));
       return dst.buffer;
     }finally{clearTimeout(timer);}
   }
@@ -119,19 +118,10 @@
       }else console.warn("Avatar proportions: packed source has changed.");
     }
     launched=true;
-    const readyToDecorate=new Promise(resolve=>{
-      let start=0;
-      const check=()=>{
-        if(document.body?.dataset.ready==='1'||start++>60){resolve();return;}
-        setTimeout(check,50);
-      };
-      setTimeout(check,30);
-    });
     const pending=new Map(),sourceText=new Map();
     async function islandPack(i){
       if(pending.has(i))return pending.get(i);
       const task=(async()=>{
-        await readyToDecorate;
         let raw=null;
         for(let trial=0;trial<2;trial++){
           try{raw=await part(files[i],i,new AbortController());break;}
@@ -159,12 +149,13 @@
       catch(e){console.warn('Preview cache cleanup failed',e);}
     })();
     document.open();document.write(html);document.close();
+    islandPack(1).catch(()=>{});
   }catch(err){
     failed=true;
     const why=signal.aborted?signal.reason?.message:err.message;
     controller.abort();
     status.textContent=why==='stalled'?'下载暂停了，45 秒没有收到新数据。':why==='version'?'地图文件和入口版本不一致。':why==='browser'?'这个浏览器不支持展开地图。':'暂时没能加载音乐岛。';
-    note.textContent=why==='version'?'如果刚同步了版本，等同步结束后再重试。':why==='browser'?'请用新版 Safari、Chrome 或 Edge 打开私密试玩链接。':'确认仍登录 GitHub、Codespace 正在运行后重试。已下载的完整分块会保留。';
+    note.textContent=why==='version'?'如果刚同步了版本，等同步结束后再重试。':why==='browser'?'请用新版 Safari、Chrome 或 Edge 打开这个试玩链接。':'检查网络后点重试，无需登录 GitHub。已下载的完整分块会保留。';
     retry.hidden=false;
     console.error(err);
   }
